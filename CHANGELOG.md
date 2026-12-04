@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.0.6](https://github.com/bakerkj/ha-gc-manager/compare/v0.0.5...v0.0.6) (2026-12-04)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#110](https://github.com/bakerkj/ha-gc-manager/issues/110)) ([44fa5ba](https://github.com/bakerkj/ha-gc-manager/commit/44fa5ba1cf07a7d6b9c6bfaa18ce4174af55053f))
+* **deps:** lock file maintenance ([#113](https://github.com/bakerkj/ha-gc-manager/issues/113)) ([0876b94](https://github.com/bakerkj/ha-gc-manager/commit/0876b94f854b28bc19c9c6784cba3e20d27ce812))
+* **deps:** update dependency uv to v0.13.10 ([#108](https://github.com/bakerkj/ha-gc-manager/issues/108)) ([cf2cec9](https://github.com/bakerkj/ha-gc-manager/commit/cf2cec92ec2f1b7c338acaf45165d44262444e63))
+* **deps:** update github-actions ([#106](https://github.com/bakerkj/ha-gc-manager/issues/106)) ([2ca4406](https://github.com/bakerkj/ha-gc-manager/commit/2ca440631cdbec4fef3b0f7e52a21d3674fff00d))
+* **deps:** update github-actions ([#111](https://github.com/bakerkj/ha-gc-manager/issues/111)) ([50d6345](https://github.com/bakerkj/ha-gc-manager/commit/50d634509ff91603ff812488e4ce4fea621a21bc))
+* **deps:** update pre-commit hook python-jsonschema/check-jsonschema to v0.40.0 ([#112](https://github.com/bakerkj/ha-gc-manager/issues/112)) ([fa5c6f6](https://github.com/bakerkj/ha-gc-manager/commit/fa5c6f6952b5878d049b38ccacd90058a7c4a8f2))
+
 ## [0.0.5](https://github.com/bakerkj/ha-gc-manager/compare/v0.0.4...v0.0.5) (2026-11-22)
 
 
