@@ -1,5 +1,33 @@
 # Changelog
 
+## [0.0.6](https://github.com/bakerkj/ha-gc-manager/compare/v0.0.5...v0.0.6) (2026-12-25)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#110](https://github.com/bakerkj/ha-gc-manager/issues/110)) ([44fa5ba](https://github.com/bakerkj/ha-gc-manager/commit/44fa5ba1cf07a7d6b9c6bfaa18ce4174af55053f))
+* **deps:** lock file maintenance ([#113](https://github.com/bakerkj/ha-gc-manager/issues/113)) ([0876b94](https://github.com/bakerkj/ha-gc-manager/commit/0876b94f854b28bc19c9c6784cba3e20d27ce812))
+* **deps:** lock file maintenance ([#117](https://github.com/bakerkj/ha-gc-manager/issues/117)) ([c2873ce](https://github.com/bakerkj/ha-gc-manager/commit/c2873ce4c37feedb69449161bfd25a07e424974c))
+* **deps:** lock file maintenance ([#124](https://github.com/bakerkj/ha-gc-manager/issues/124)) ([d18a602](https://github.com/bakerkj/ha-gc-manager/commit/d18a6021938b56fe5d42efdb1a5656338f1a0761))
+* **deps:** update dependency uv to v0.13.10 ([#108](https://github.com/bakerkj/ha-gc-manager/issues/108)) ([cf2cec9](https://github.com/bakerkj/ha-gc-manager/commit/cf2cec92ec2f1b7c338acaf45165d44262444e63))
+* **deps:** update dependency uv to v0.13.13 ([#114](https://github.com/bakerkj/ha-gc-manager/issues/114)) ([57f8b5f](https://github.com/bakerkj/ha-gc-manager/commit/57f8b5f3dd19951aad2352ffb941419f512bdaa9))
+* **deps:** update dependency uv to v0.13.14 ([#119](https://github.com/bakerkj/ha-gc-manager/issues/119)) ([f3b4f33](https://github.com/bakerkj/ha-gc-manager/commit/f3b4f33e47468dea5a0a16596df1c93280df3500))
+* **deps:** update dependency uv to v0.13.15 ([#121](https://github.com/bakerkj/ha-gc-manager/issues/121)) ([2e79811](https://github.com/bakerkj/ha-gc-manager/commit/2e79811d672ac4b4618635d920c041dcc1b6f0b6))
+* **deps:** update dependency uv to v0.14.0 ([#125](https://github.com/bakerkj/ha-gc-manager/issues/125)) ([3f53ced](https://github.com/bakerkj/ha-gc-manager/commit/3f53ced3737f480f8639a64778b160ca996f2be2))
+* **deps:** update github-actions ([#106](https://github.com/bakerkj/ha-gc-manager/issues/106)) ([2ca4406](https://github.com/bakerkj/ha-gc-manager/commit/2ca440631cdbec4fef3b0f7e52a21d3674fff00d))
+* **deps:** update github-actions ([#111](https://github.com/bakerkj/ha-gc-manager/issues/111)) ([50d6345](https://github.com/bakerkj/ha-gc-manager/commit/50d634509ff91603ff812488e4ce4fea621a21bc))
+* **deps:** update github-actions ([#115](https://github.com/bakerkj/ha-gc-manager/issues/115)) ([19761b1](https://github.com/bakerkj/ha-gc-manager/commit/19761b1a15d2ca6e0ba5dfb2faacd7c1b67fe1c6))
+* **deps:** update github-actions ([#122](https://github.com/bakerkj/ha-gc-manager/issues/122)) ([8dfcf6a](https://github.com/bakerkj/ha-gc-manager/commit/8dfcf6a30eb65dccf688254ef6f1678a6ddca30b))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#118](https://github.com/bakerkj/ha-gc-manager/issues/118)) ([49030be](https://github.com/bakerkj/ha-gc-manager/commit/49030be5fe610a398fcb8ee157849d0dd5206028))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#128](https://github.com/bakerkj/ha-gc-manager/issues/128)) ([5d1e7c1](https://github.com/bakerkj/ha-gc-manager/commit/5d1e7c1e169535cfbd3d022452d471f7a2aaa8bd))
+* **deps:** update j178/prek-action action to v3.1.3 ([#129](https://github.com/bakerkj/ha-gc-manager/issues/129)) ([e4c6a30](https://github.com/bakerkj/ha-gc-manager/commit/e4c6a30981a955f2a1262f9b4864819182c528d5))
+* **deps:** update pre-commit hook aleksac/hadolint-py to v2.17.0 ([#127](https://github.com/bakerkj/ha-gc-manager/issues/127)) ([8e2f6ec](https://github.com/bakerkj/ha-gc-manager/commit/8e2f6ec101b04b38bb7b1ace40cee495ed9473f3))
+* **deps:** update pre-commit hook astral-sh/ruff-pre-commit to v0.17.8 ([#126](https://github.com/bakerkj/ha-gc-manager/issues/126)) ([33b9b48](https://github.com/bakerkj/ha-gc-manager/commit/33b9b488d69f68c5d063a98542eb3ea22d669364))
+* **deps:** update pre-commit hook python-jsonschema/check-jsonschema to v0.40.0 ([#112](https://github.com/bakerkj/ha-gc-manager/issues/112)) ([fa5c6f6](https://github.com/bakerkj/ha-gc-manager/commit/fa5c6f6952b5878d049b38ccacd90058a7c4a8f2))
+* **deps:** update pre-commit hook rbubley/mirrors-prettier to v3.10.2 ([#116](https://github.com/bakerkj/ha-gc-manager/issues/116)) ([0f32e6b](https://github.com/bakerkj/ha-gc-manager/commit/0f32e6b4457b6f5385a4463fe31f92e4d76f47f8))
+* **deps:** update pre-commit hook rbubley/mirrors-prettier to v3.10.3 ([#123](https://github.com/bakerkj/ha-gc-manager/issues/123)) ([961f5ff](https://github.com/bakerkj/ha-gc-manager/commit/961f5ffb1e38df2ec6fe25e0618b3f8cafef2a05))
+* **deps:** update pre-commit hooks ([#120](https://github.com/bakerkj/ha-gc-manager/issues/120)) ([fde7276](https://github.com/bakerkj/ha-gc-manager/commit/fde72769ff273fb0da0d9fcedfbe966f19df4c53))
+
 ## [0.0.5](https://github.com/bakerkj/ha-gc-manager/compare/v0.0.4...v0.0.5) (2026-11-22)
 
 
